@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Pusher Barber Shop – Stile, Precisione e Tradizione Barber a Bologna. Tagli su misura, rasature classiche e cura della barba in centro a Bologna.">
+    <title>Pusher Barber Shop | Barberia Autentica a Bologna</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Nav -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Pusher <span>Barber</span></a>
+            <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">Chi Siamo</a>
+                <a href="#services">Servizi</a>
+                <a href="#contact">Prenota</a>
+                <a href="tel:+39051270954" class="btn-nav">Chiama</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Hero -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in">Pusher Barber Shop —<br>Stile, Precisione e Tradizione Barber a Bologna</h1>
+            <p class="hero-impact fade-in">Tagli su misura | Rasature Classiche | Stile Personale</p>
+            <p class="hero-subtitle fade-in">Un’esperienza di taglio e rasatura pensata per l’uomo moderno.</p>
+            <div class="hero-buttons fade-in">
+                <a href="#services" class="btn btn-outline">I nostri servizi</a>
+                <a href="#contact" class="btn btn-primary">Prenota ora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Chi Siamo -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text fade-in">
+                    <h2 class="section-title text-left">Chi Siamo</h2>
+                    <p class="lead">“Pusher Barber Shop è un salone di barberia autentico situato in Piazza Franklin
+                        Delano Roosevelt a Bologna (40123). Qui uniamo esperienza, creatività e tradizione per offrire
+                        tagli di capelli moderni, rasature professionali e servizi personalizzati.”</p>
+                    <p>La nostra filosofia è semplice: qualità, stile e soddisfazione del cliente ad ogni visita.</p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <span class="feature-icon">✂️</span>
+                            <h4>Taglio uomo</h4>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🪒</span>
+                            <h4>Rasatura classica</h4>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">💈</span>
+                            <h4>Styling & rifiniture</h4>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🧔</span>
+                            <h4>Cura della barba</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image fade-in">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=800"
+                        alt="Barbershop Interior" class="img-effect">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Servizi -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">I Nostri Servizi</h2>
+            <div class="services-list">
+                <!-- Taglio -->
+                <div class="service-card fade-in">
+                    <div class="card-content">
+                        <h3>Taglio Uomo</h3>
+                        <p>Tagli moderni e personalizzati secondo la forma del viso e lo stile individuale.</p>
+                    </div>
+                    <span class="service-price">Da €25</span>
+                </div>
+                <!-- Rasatura -->
+                <div class="service-card fade-in">
+                    <div class="card-content">
+                        <h3>Rasatura Classica</h3>
+                        <p>Rasature curate e confortevoli con panni caldi e prodotti di qualità.</p>
+                    </div>
+                    <span class="service-price">Da €20</span>
+                </div>
+                <!-- Barba -->
+                <div class="service-card fade-in">
+                    <div class="card-content">
+                        <h3>Barba & Baffi</h3>
+                        <p>Rifiniture professionali, definizione della linea e styling barba.</p>
+                    </div>
+                    <span class="service-price">Da €15</span>
+                </div>
+                <!-- Extra -->
+                <div class="service-card fade-in">
+                    <div class="card-content">
+                        <h3>Servizi Extra</h3>
+                        <p>Trattamenti di styling e cura personale. Prezzi variabili.</p>
+                    </div>
+                    <span class="service-price">Contattaci</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Contatti & Prenotazione -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contatti & Prenotazione</h2>
+            <div class="contact-grid">
+                <!-- Info -->
+                <div class="contact-info fade-in">
+                    <h3>Pusher Barber Shop</h3>
+                    <div class="info-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Piazza Franklin Delano Roosevelt, 4/L, 40123 Bologna
+                            BO, Italia</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+39051270954">+39 051 270954</a></p>
+                        <p><i class="fas fa-envelope"></i> <a
+                                href="mailto:soullstrear@yahoo.it">soullstrear@yahoo.it</a></p>
+                    </div>
+
+                    <div class="opening-hours">
+                        <h4>Orari di Apertura</h4>
+                        <ul>
+                            <li><span>Martedì – Sabato</span> <span>10:30 – 19:30</span></li>
+                            <li><span>Lunedì e Domenica</span> <span>Chiuso</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="booking-form-box fade-in">
+                    <h3>Prenota il tuo appuntamento</h3>
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Telefono" required>
+                        </div>
+                        <div class="form-group">
+                            <select name="service" required>
+                                <option value="" disabled selected>Seleziona servizio</option>
+                                <option value="taglio">Taglio Uomo</option>
+                                <option value="rasatura">Rasatura Classica</option>
+                                <option value="barba">Barba & Baffi</option>
+                                <option value="altro">Altro</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <input type="date" name="date" required>
+                            <input type="time" name="time" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="3" placeholder="Messaggio (opzionale)"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Prenota Ora</button>
+                        <p class="form-note">Ti risponderemo il prima possibile per confermare la tua prenotazione.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Mappa -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Dove Siamo</h2>
+            <div class="map-container fade-in">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1138.16524!2d11.3415174!3d44.4939!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477e2d9a6c6c6c6c%3A0x6a87c1f1f1d1f1d!2sP.za%20Franklin%20Delano%20Roosevelt%2C%204%2FL%2C%2040123%20Bologna%20BO!5e0!3m2!1sit!2sit!4v1707900000000"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <p class="map-caption">Clicca sulla mappa per ottenere indicazioni stradali verso il nostro salone.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Pusher Barber Shop</h3>
+                    <p>Piazza Franklin Delano Roosevelt, 4/L,<br>40123 Bologna BO, Italia</p>
+                </div>
+                <div class="footer-contact">
+                    <p>Tel: +39 051 270954</p>
+                    <p>Email: soullstrear@yahoo.it</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <p class="copyright">© 2026 Pusher Barber Shop. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
